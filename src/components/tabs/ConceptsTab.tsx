@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { ShoppingBag, Coffee, Truck, Star, Flag, ArrowRight } from 'lucide-react';
+import ProjectsShowcase from '@/components/ProjectsShowcase';
 
 const CONCEPTS = [
   {
@@ -57,6 +58,8 @@ export default function ConceptsTab() {
         <div className="w-16 h-[2px] bg-bold-gold mb-4" />
         <p className="text-bold-muted text-base max-w-2xl">{t('sub')}</p>
       </div>
+
+      <ProjectsShowcase />
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {CONCEPTS.map(concept => (

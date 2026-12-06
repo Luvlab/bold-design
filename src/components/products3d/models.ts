@@ -222,6 +222,44 @@ const cart = (L: number, W: number, H: number) => (): THREE.Group => {
   return g;
 };
 
+// KAHN Street Food truck: a step van whose roof is a ger crown (toono) with felt walls, a painted
+// Mongolian door at the back and a wide serving hatch on the kerb side.
+const kahnTruck = (): THREE.Group => {
+  const m = mats(), g = new THREE.Group(), L = 5800, W = 2200, H = 2300, CL = 500;
+  const felt = new THREE.MeshPhysicalMaterial({ color: 0xf1ebdf, roughness: 0.95, sheen: 0.6, sheenColor: new THREE.Color(0xffffff) });
+  const red = new THREE.MeshPhysicalMaterial({ color: 0xb3261e, roughness: 0.4, clearcoat: 0.6 });
+  const blue = new THREE.MeshPhysicalMaterial({ color: 0x1f4e8c, roughness: 0.5 });
+  const glassDark = new THREE.MeshPhysicalMaterial({ color: 0x223038, roughness: 0.1, metalness: 0.2 });
+  g.add(box(L - 1400, H, W, 60, felt, -700 + 0, CL, 0));                    // box body
+  g.add(box(1400, H * 0.62, W, 160, m.ceramicWhite, (L - 1400) / 2 + 0, CL, 0)); // cab
+  g.add(box(30, H * 0.3, W - 300, 10, glassDark, L / 2 - 20 + 0, CL + H * 0.3, 0)); // windscreen
+  g.add(box(L - 1400 + 10, 120, W + 10, 20, blue, -700, CL + 240, 0));     // blue band with the knot pattern
+  for (let x = -L / 2 + 300; x < L / 2 - 1500; x += 260) g.add(box(120, 40, 4, 6, m.brass, x, CL + 280, W / 2 + 6)); // gold ulzii marks
+  // roof: shallow ger dome with radial ribs and the toono ring
+  const R = W / 2 - 40, dome = mesh(new THREE.SphereGeometry(1, 48, 16, 0, Math.PI * 2, 0, Math.PI / 2), felt);
+  dome.scale.set((L - 1400) / 2 - 40, 420, R); dome.position.set(-700, CL + H, 0); g.add(dome);
+  // red roof poles (uni) drawn as meridians of the same ellipsoid, so they sit on the felt
+  for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2, pts: THREE.Vector3[] = [];
+    for (let k = 0; k <= 16; k++) { const t = (k / 16) * (Math.PI / 2) * 0.86; pts.push(new THREE.Vector3(Math.cos(a) * Math.cos(t) * ((L - 1400) / 2 - 40) * 1.003, Math.sin(t) * 420 * 1.003, Math.sin(a) * Math.cos(t) * R * 1.003)); }
+    const rib = mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 14, 6), red); rib.position.set(-700, CL + H, 0); g.add(rib); }
+  const toono = mesh(new THREE.TorusGeometry(260, 40, 12, 40), red); toono.rotation.x = Math.PI / 2; toono.position.set(-700, CL + H + 420, 0); g.add(toono);
+  // kerb side: serving hatch with an awning and a counter
+  g.add(box(2600, 900, 20, 10, m.black, -900, CL + 1050, W / 2 + 2));
+  const aw = box(2700, 30, 900, 10, red, -900, 0, 0); aw.position.set(-900, CL + 2010, W / 2 + 420); aw.rotation.x = 0.18; g.add(aw);
+  g.add(box(2700, 40, 380, 8, m.walnut, -900, CL + 1020, W / 2 + 190));
+  // back: the painted ger door, red with gold frame
+  g.add(box(20, 1800, 900, 20, red, -L / 2 + 0, CL + 100, 0));
+  g.add(box(24, 1840, 40, 6, m.brass, -L / 2 - 2, CL + 80, 470)); g.add(box(24, 1840, 40, 6, m.brass, -L / 2 - 2, CL + 80, -470));
+  g.add(box(24, 40, 980, 6, m.brass, -L / 2 - 2, CL + 1900, 0));
+  // chassis and wheels
+  g.add(box(L - 200, 200, W - 300, 10, m.black, 0, CL - 200, 0));
+  [[-L / 2 + 1100, 1], [-L / 2 + 1100, -1], [L / 2 - 900, 1], [L / 2 - 900, -1]].forEach(([x, s]) => {
+    const w = mesh(new THREE.CylinderGeometry(390, 390, 260, 40), m.rubber, x, 390, s * (W / 2 - 160)); w.rotation.x = Math.PI / 2; g.add(w);
+    const hub = mesh(new THREE.CylinderGeometry(180, 180, 270, 32), m.steel, x, 390, s * (W / 2 - 160)); hub.rotation.x = Math.PI / 2; g.add(hub);
+  });
+  return g;
+};
+
 // keyed by the product name used on the page
 export const MODELS: Record<string, ProductModel> = {
   'Ramasse-monnaie inox rectangulaire avec clip': { id: 'coin-tray', build: coinTray, size: '190 × 120 × 16 mm', assumed: 'taille estimée d’après la référence' },
@@ -235,5 +273,6 @@ export const MODELS: Record<string, ProductModel> = {
   'Système réceptoire sous bouche bière à pression': { id: 'drip-tray', build: dripTray, size: '360 × 140 × 24 mm', assumed: 'taille proposée, robinet en contexte' },
   'Meuble accueil design': { id: 'reception-desk', build: receptionDesk, size: '1800 × 700 × 1130 mm', assumed: 'taille proposée' },
   'Meubles sur roulettes 446×1232mm': { id: 'cart-446', build: cart(1232, 446, 900), size: '1232 × 446 mm, h 900 mm', assumed: 'hauteur supposée 900 mm' },
+  'KAHN Street Food': { id: 'kahn-truck', build: kahnTruck, size: '5,8 × 2,2 × 3,3 m', assumed: 'véhicule et mesures proposés' },
   'Meubles sur roulettes 504×1562mm': { id: 'cart-504', build: cart(1562, 504, 900), size: '1562 × 504 mm, h 900 mm', assumed: 'hauteur supposée 900 mm' },
 };
