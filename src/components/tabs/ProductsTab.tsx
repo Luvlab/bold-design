@@ -1,7 +1,10 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { useCallback, useState } from 'react';
 import { Package, CheckCircle, Circle, ExternalLink } from 'lucide-react';
+import { ProductPreview, ProductViewer3D } from '@/components/products3d/ProductViewer';
+import { MODELS } from '@/components/products3d/models';
 
 const PRODUCTS_NOTION = [
   { name: 'Ramasse-monnaie inox rectangulaire avec clip', status: 'research', url: 'https://materiel.hellopro.fr/coupelle-ramasse-monnaie-inox-rectangulaire-avec-clip-2059988-3001541-produit.html' },
@@ -27,9 +30,12 @@ const STATUS_CONFIG = {
 
 export default function ProductsTab() {
   const t = useTranslations('products');
+  const [open, setOpen] = useState<string | null>(null);
+  const close = useCallback(() => setOpen(null), []);
 
   return (
     <div className="space-y-12">
+      {open && <ProductViewer3D name={open} onClose={close} />}
       <div>
         <h2 className="text-3xl md:text-5xl font-bold text-bold-light mb-2">{t('title')}</h2>
         <div className="w-16 h-[2px] bg-bold-gold mb-4" />
@@ -62,7 +68,10 @@ export default function ProductsTab() {
                 </div>
               </div>
 
+              <ProductPreview name={product.name} onOpen={() => setOpen(product.name)} />
+
               <p className="text-bold-light text-sm font-medium leading-snug">{product.name}</p>
+              {MODELS[product.name] && <p className="text-bold-muted text-[11px]">{MODELS[product.name].size}</p>}
 
               {product.url && (
                 <a
