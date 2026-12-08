@@ -14,7 +14,10 @@
     "tagline": "Des ponts entre la Mongolie\net l’Europe.",
     "sub": "Fort d’un parcours dans la restauration et la gastronomie, Bold relie les deux par le design, les concepts culinaires, les applications et la technologie.",
     "cta": "Découvrir",
-    "partner_cta": "Devenir partenaire"
+    "partner_cta": "Devenir partenaire",
+    "stat_years": "Années d’expérience",
+    "stat_concepts": "Concepts actifs",
+    "stat_ambition": "Ambition"
   },
   "story": {
     "title": "L'Histoire de Bold",
@@ -27,7 +30,20 @@
     "mongolia_title": "La Mongolie en Cœur",
     "mongolia": "Bold ne rêve pas seulement Paris. Il veut faire grandir en Mongolie la gastronomie et la technologie, avec les standards européens : de la cuisine de rue à la haute gastronomie, et des applications utiles au quotidien.",
     "tech_title": "Applications & Technologie",
-    "tech": "Bold Design développe aussi des applications et des solutions technologiques, de l’idée au produit, pour des clients et des partenaires en Europe et en Mongolie."
+    "tech": "Bold Design développe aussi des applications et des solutions technologiques, de l’idée au produit, pour des clients et des partenaires en Europe et en Mongolie.",
+    "journey": "Parcours",
+    "j1_year": "Mongolie",
+    "j1_title": "Naissance",
+    "j1_desc": "Né dans les steppes de Mongolie. Les racines qui définissent tout.",
+    "j2_year": "Paris",
+    "j2_title": "Arrivée à Paris",
+    "j2_desc": "Découverte de la gastronomie française. Un monde de saveurs et de rigueur.",
+    "j3_year": "Formation",
+    "j3_title": "Expérience terrain",
+    "j3_desc": "Années dans les meilleures cuisines parisiennes. De la plonge à la direction.",
+    "j4_year": "Aujourd’hui",
+    "j4_title": "Bold Design",
+    "j4_desc": "Des ponts entre la Mongolie et l’Europe : objets, concepts, applications et technologie."
   },
   "concepts": {
     "title": "Concepts Culinaires",

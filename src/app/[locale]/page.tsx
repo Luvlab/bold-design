@@ -122,9 +122,9 @@ function HeroSection({ onCta, onPartner }: { onCta: () => void; onPartner: () =>
         {/* Stats */}
         <div className="grid grid-cols-3 gap-8 mt-20 pt-12 border-t border-bold-border max-w-lg">
           {[
-            { n: '10+', label: 'Années d\'expérience' },
-            { n: '5', label: 'Concepts actifs' },
-            { n: '∞', label: 'Ambition' },
+            { n: '10+', label: t('stat_years') },
+            { n: '5', label: t('stat_concepts') },
+            { n: '∞', label: t('stat_ambition') },
           ].map(s => (
             <div key={s.n}>
               <div className="text-2xl font-bold text-bold-gold">{s.n}</div>

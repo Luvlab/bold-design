@@ -14,7 +14,10 @@
     "tagline": "Building bridges between\nMongolia and Europe.",
     "sub": "With a background in restaurants and gastronomy, Bold connects the two through design, culinary concepts, apps and technology.",
     "cta": "Discover",
-    "partner_cta": "Become a partner"
+    "partner_cta": "Become a partner",
+    "stat_years": "Years of experience",
+    "stat_concepts": "Active concepts",
+    "stat_ambition": "Ambition"
   },
   "story": {
     "title": "Bold's Story",
@@ -27,7 +30,20 @@
     "mongolia_title": "Mongolia at Heart",
     "mongolia": "Bold doesn't only dream Paris. He wants to grow both gastronomy and technology in Mongolia with European standards: from street food to haute cuisine, and apps that are useful every day.",
     "tech_title": "Apps & Technology",
-    "tech": "Bold Design also develops apps and technology solutions, from idea to product, for clients and partners in Europe and Mongolia."
+    "tech": "Bold Design also develops apps and technology solutions, from idea to product, for clients and partners in Europe and Mongolia.",
+    "journey": "Journey",
+    "j1_year": "Mongolia",
+    "j1_title": "Birth",
+    "j1_desc": "Born in the steppes of Mongolia. The roots that define everything.",
+    "j2_year": "Paris",
+    "j2_title": "Arrival in Paris",
+    "j2_desc": "Discovering French gastronomy. A world of flavours and rigour.",
+    "j3_year": "Training",
+    "j3_title": "Hands-on experience",
+    "j3_desc": "Years in the finest Parisian kitchens. From washing up to management.",
+    "j4_year": "Today",
+    "j4_title": "Bold Design",
+    "j4_desc": "Bridges between Mongolia and Europe: objects, concepts, apps and technology."
   },
   "concepts": {
     "title": "Culinary Concepts",

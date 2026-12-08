@@ -93,7 +93,8 @@ export async function proxy(request: NextRequest) {
     const isAlreadyLocaled = SUPPORTED_LOCALES.includes(pathLocale);
     const currentLocale = isAlreadyLocaled ? pathLocale : DEFAULT_LOCALE;
 
-    if (locale !== currentLocale && source !== 'default') {
+    // A link that already names a language wins (/mn must not become /en/mn)
+    if (!isAlreadyLocaled && locale !== currentLocale && source !== 'default') {
       // Build redirect to locale-prefixed path
       const newPath = locale === DEFAULT_LOCALE
         ? pathname  // fr has no prefix (as-needed)

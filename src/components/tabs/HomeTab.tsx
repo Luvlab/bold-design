@@ -77,14 +77,14 @@ export default function HomeTab() {
 
       {/* Journey timeline */}
       <div>
-        <h3 className="text-xs text-bold-muted uppercase tracking-widest mb-8">Parcours</h3>
+        <h3 className="text-xs text-bold-muted uppercase tracking-widest mb-8">{t('journey')}</h3>
         <div className="relative">
           <div className="absolute left-4 top-0 bottom-0 w-[1px] bg-bold-border" />
           {[
-            { year: 'Mongolie', icon: Mountain, title: 'Naissance', desc: 'Né dans les steppes de Mongolie. Les racines qui définissent tout.', color: 'text-bold-red' },
-            { year: 'Paris', icon: Utensils, title: 'Arrivée à Paris', desc: 'Découverte de la gastronomie française. Un monde de saveurs et de rigueur.', color: 'text-bold-gold' },
-            { year: 'Formation', icon: Star, title: 'Expérience terrain', desc: 'Années dans les meilleures cuisines parisiennes. De la plonge à la direction.', color: 'text-bold-gold' },
-            { year: 'Aujourd\'hui', icon: Star, title: 'Bold Design', desc: 'Objets, concepts de restauration, applications et technologie, pour l’Europe et la Mongolie.', color: 'text-bold-gold' },
+            { year: t('j1_year'), icon: Mountain, title: t('j1_title'), desc: t('j1_desc'), color: 'text-bold-red' },
+            { year: t('j2_year'), icon: Utensils, title: t('j2_title'), desc: t('j2_desc'), color: 'text-bold-gold' },
+            { year: t('j3_year'), icon: Star, title: t('j3_title'), desc: t('j3_desc'), color: 'text-bold-gold' },
+            { year: t('j4_year'), icon: Star, title: t('j4_title'), desc: t('j4_desc'), color: 'text-bold-gold' },
           ].map((item, i) => (
             <div key={i} className="flex gap-6 pb-10 relative">
               <div className={`w-8 h-8 rounded-full bg-bold-card border border-bold-border flex items-center justify-center flex-shrink-0 relative z-10`}>
