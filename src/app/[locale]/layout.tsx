@@ -7,10 +7,10 @@ import '../globals.css';
 
 export const metadata: Metadata = {
   title: 'Bold Design — Paris × Mongolie',
-  description: 'Design d’objets, concepts de restauration, applications et technologie pour l’Europe et la Mongolie.',
+  description: 'Parcours en restauration et gastronomie. Design, concepts culinaires, applications et technologie entre la Mongolie et l’Europe.',
   openGraph: {
     title: 'Bold Design',
-    description: 'Design, restauration et technologie, de l’Europe à la Mongolie.',
+    description: 'Des ponts entre la Mongolie et l’Europe.',
     type: 'website',
   },
 };
