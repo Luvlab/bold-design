@@ -7,10 +7,10 @@ import '../globals.css';
 
 export const metadata: Metadata = {
   title: 'Bold Design — Paris × Mongolie',
-  description: 'Design d\'objets haut de gamme pour la restauration. Concepts culinaires. De la rue à la gastronomie.',
+  description: 'Design d’objets, concepts de restauration, applications et technologie pour l’Europe et la Mongolie.',
   openGraph: {
     title: 'Bold Design',
-    description: 'Réinventer la restauration, de Paris à Oulan-Bator.',
+    description: 'Design, restauration et technologie, de l’Europe à la Mongolie.',
     type: 'website',
   },
 };

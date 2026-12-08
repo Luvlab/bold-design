@@ -11,8 +11,8 @@
     "logout": "Déconnexion"
   },
   "hero": {
-    "tagline": "Réinventer la restauration,\nde Paris à Oulan-Bator.",
-    "sub": "Design d'objets haut de gamme pour la restauration. Concepts culinaires. Rue, bistrots, gastronomie.",
+    "tagline": "Design, restauration et technologie,\nde l’Europe à la Mongolie.",
+    "sub": "Objets haut de gamme et concepts culinaires pour la restauration. Développement d’applications et de solutions technologiques pour l’Europe et la Mongolie.",
     "cta": "Découvrir",
     "partner_cta": "Devenir partenaire"
   },
@@ -20,12 +20,14 @@
     "title": "L'Histoire de Bold",
     "p1": "Né en Mongolie, élevé à Paris. Khuselbold Amartuvshin a grandi entre deux mondes — les steppes d'Asie centrale et les bistrots du 18ème arrondissement. Cette dualité forge sa vision : une gastronomie sans frontières, ancrée dans l'exigence et l'authenticité.",
     "p2": "Des années passées dans les cuisines et les salles des meilleurs établissements parisiens lui ont donné une maîtrise totale de la chaîne restauration — du concept à l'assiette, du mobilier à l'accueil. Bold Design, c'est cette expertise condensée en objets et en concepts.",
-    "p3": "Aujourd'hui, il crée des accessoires de table haut de gamme, développe des concepts de restauration innovants, et porte l'ambition d'exporter ce savoir-faire dans sa terre ancestrale : la Mongolie.",
+    "p3": "Aujourd’hui, il crée des accessoires de table haut de gamme, développe des concepts de restauration, des applications et des solutions technologiques, pour l’Europe et pour sa terre ancestrale : la Mongolie.",
     "quote": "\"Chaque objet dans un restaurant raconte une histoire. Je veux que cette histoire soit belle.\"",
     "mission_title": "La Mission",
-    "mission": "Améliorer chaque dimension de l'expérience restaurant — l'objet, l'espace, le service, la nourriture — par le design et l'innovation.",
+    "mission": "Améliorer l’expérience, au restaurant comme à l’écran — l’objet, l’espace, le service, la nourriture et les outils numériques — par le design et la technologie.",
     "mongolia_title": "La Mongolie en Cœur",
-    "mongolia": "Bold ne rêve pas seulement Paris. Il porte le projet de transformer la scène gastronomique mongole, en y apportant les standards parisiens de la cuisine de rue à la haute gastronomie."
+    "mongolia": "Bold ne rêve pas seulement Paris. Il veut faire grandir en Mongolie la gastronomie et la technologie, avec les standards européens : de la cuisine de rue à la haute gastronomie, et des applications utiles au quotidien.",
+    "tech_title": "Applications & Technologie",
+    "tech": "Bold Design développe aussi des applications et des solutions technologiques, de l’idée au produit, pour des clients et des partenaires en Europe et en Mongolie."
   },
   "concepts": {
     "title": "Concepts Culinaires",
@@ -102,7 +104,8 @@
       "Expertise terrain en restauration parisienne (de la rue à la gastronomie)",
       "Accès au marché mongol en développement",
       "Design d'objets sur-mesure pour la restauration",
-      "Réseau solide dans la nuit et la gastronomie parisienne"
+      "Réseau solide dans la nuit et la gastronomie parisienne",
+      "Développement d’applications et de technologies pour l’Europe et la Mongolie"
     ],
     "looking_for": "Nous cherchons",
     "looking": [

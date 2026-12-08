@@ -11,8 +11,8 @@
     "logout": "Logout"
   },
   "hero": {
-    "tagline": "Reinventing the restaurant experience,\nfrom Paris to Ulaanbaatar.",
-    "sub": "Premium restaurant objects. Culinary concepts. Street food to fine dining.",
+    "tagline": "Design, restaurants and technology,\nfrom Europe to Mongolia.",
+    "sub": "Premium objects and culinary concepts for restaurants. App and technology development for Europe and Mongolia.",
     "cta": "Discover",
     "partner_cta": "Become a partner"
   },
@@ -20,12 +20,14 @@
     "title": "Bold's Story",
     "p1": "Born in Mongolia, raised in Paris. Khuselbold Amartuvshin grew up between two worlds — the steppes of Central Asia and the bistros of the 18th arrondissement. This duality shapes his vision: a borderless gastronomy, rooted in excellence and authenticity.",
     "p2": "Years spent in the kitchens and dining rooms of Paris's finest establishments gave him total mastery of the restaurant chain — from concept to plate, furniture to front-of-house. Bold Design is that expertise distilled into objects and concepts.",
-    "p3": "Today, he creates premium tabletop accessories, develops innovative restaurant concepts, and carries the ambition to export this know-how to his ancestral land: Mongolia.",
+    "p3": "Today, he creates premium tabletop accessories and develops restaurant concepts, apps and technology, for Europe and for his ancestral land: Mongolia.",
     "quote": "\"Every object in a restaurant tells a story. I want that story to be beautiful.\"",
     "mission_title": "The Mission",
-    "mission": "Improve every dimension of the restaurant experience — the object, the space, the service, the food — through design and innovation.",
+    "mission": "Improve the experience, at the table and on the screen — the object, the space, the service, the food and the digital tools — through design and technology.",
     "mongolia_title": "Mongolia at Heart",
-    "mongolia": "Bold doesn't only dream Paris. He carries the project of transforming the Mongolian gastronomic scene, bringing Parisian standards from street food to haute cuisine."
+    "mongolia": "Bold doesn't only dream Paris. He wants to grow both gastronomy and technology in Mongolia with European standards: from street food to haute cuisine, and apps that are useful every day.",
+    "tech_title": "Apps & Technology",
+    "tech": "Bold Design also develops apps and technology solutions, from idea to product, for clients and partners in Europe and Mongolia."
   },
   "concepts": {
     "title": "Culinary Concepts",
@@ -102,7 +104,8 @@
       "Ground-level expertise in Parisian dining (street food to gastronomy)",
       "Access to the developing Mongolian market",
       "Custom restaurant object design",
-      "Strong network in Parisian nightlife and gastronomy"
+      "Strong network in Parisian nightlife and gastronomy",
+      "App and technology development for Europe and Mongolia"
     ],
     "looking_for": "We're looking for",
     "looking": [

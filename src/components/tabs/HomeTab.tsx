@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { Mountain, Utensils, Star } from 'lucide-react';
+import { Mountain, Utensils, Star, Smartphone } from 'lucide-react';
 
 export default function HomeTab() {
   const t = useTranslations('story');
@@ -64,6 +64,17 @@ export default function HomeTab() {
         </div>
       </div>
 
+      {/* Apps and technology */}
+      <div className="bold-card p-8 rounded-sm">
+        <div className="flex items-center gap-3 mb-4">
+          <div className="w-10 h-10 bg-bold-gold/10 rounded-sm flex items-center justify-center">
+            <Smartphone size={18} className="text-bold-gold" />
+          </div>
+          <h3 className="text-bold-light font-semibold text-sm tracking-wider uppercase">{t('tech_title')}</h3>
+        </div>
+        <p className="text-bold-muted text-sm leading-relaxed">{t('tech')}</p>
+      </div>
+
       {/* Journey timeline */}
       <div>
         <h3 className="text-xs text-bold-muted uppercase tracking-widest mb-8">Parcours</h3>
@@ -73,7 +84,7 @@ export default function HomeTab() {
             { year: 'Mongolie', icon: Mountain, title: 'Naissance', desc: 'Né dans les steppes de Mongolie. Les racines qui définissent tout.', color: 'text-bold-red' },
             { year: 'Paris', icon: Utensils, title: 'Arrivée à Paris', desc: 'Découverte de la gastronomie française. Un monde de saveurs et de rigueur.', color: 'text-bold-gold' },
             { year: 'Formation', icon: Star, title: 'Expérience terrain', desc: 'Années dans les meilleures cuisines parisiennes. De la plonge à la direction.', color: 'text-bold-gold' },
-            { year: 'Aujourd\'hui', icon: Star, title: 'Bold Design', desc: 'Création d\'objets et de concepts pour révolutionner la restauration.', color: 'text-bold-gold' },
+            { year: 'Aujourd\'hui', icon: Star, title: 'Bold Design', desc: 'Objets, concepts de restauration, applications et technologie, pour l’Europe et la Mongolie.', color: 'text-bold-gold' },
           ].map((item, i) => (
             <div key={i} className="flex gap-6 pb-10 relative">
               <div className={`w-8 h-8 rounded-full bg-bold-card border border-bold-border flex items-center justify-center flex-shrink-0 relative z-10`}>
